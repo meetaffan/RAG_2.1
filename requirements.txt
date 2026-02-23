@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+redis
+rq
+langchain-qdrant
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+google-genai
+python-dotenv
+pypdf
